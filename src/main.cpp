@@ -487,7 +487,7 @@ class $modify(MyPlayerLayer, PlayLayer) {
 
 class $modify(RandTriggerGameObject)
 {
-	virtual void triggerObject(GJBaseGameLayer * a, int b, gd::vector<int> const* c) {
+	virtual void triggerObject(GJBaseGameLayer * a, int b, std::vector<int> const* c) {
 		PlayLayer* pl = PlayLayer::get();
 		if ((pl != nullptr) && (checkIfLabyrinth(pl) == 1) && (pl->m_effectManager->countForItem(2009) == 1)) {
 			uint64_t seed = pl->m_effectManager->countForItem(2011);
